@@ -1,0 +1,8 @@
+dominio;indicador;valor
+Baterias;Total registros validos;1000.0
+Baterias;SOH promedio (%);85.19
+Baterias;Temperatura maxima media (C);35.24
+Baterias;Porcentaje en alerta termica (>40C);24.7
+Estaciones;Total registros validos;500.0
+Estaciones;Consumo promedio mensual (kWh);2649.76
+Estaciones;Consumo maximo mensual (kWh);4989.3
